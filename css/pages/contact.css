@@ -1,0 +1,118 @@
+
+/* =====================================================
+   BANDARBAN GYM & SPORTS ZONE — contact.css
+   Contact section only.
+===================================================== */
+
+/* ---------- CONTACT SECTION ---------- */
+
+.home-contact {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg);
+}
+
+/* ---------- CONTACT GRID ---------- */
+
+.home-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* ---------- CONTACT HEADING ---------- */
+
+.home-contact-grid h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(4rem, 8vw, 8rem);
+    font-weight: 400;
+    line-height: 0.85;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+}
+
+.home-contact-grid h2::first-line {
+    color: var(--white);
+}
+
+/* ---------- ADDRESS ---------- */
+
+.home-contact-address {
+    max-width: 430px;
+    margin: 0 0 30px;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* ---------- CONTACT ACTIONS ---------- */
+
+.home-contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.home-contact-actions .btn {
+    min-width: 140px;
+}
+
+/* ---------- WHATSAPP BUTTON ---------- */
+
+.home-contact-actions .btn-whatsapp {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.home-contact-actions .btn-whatsapp:hover {
+    background: #fff;
+    color: #111;
+    border-color: #fff;
+    box-shadow: none;
+}
+
+/* ---------- TABLET ---------- */
+
+@media (max-width: 860px) {
+
+    .home-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 600px) {
+
+    .home-contact-grid h2 {
+        font-size: clamp(3.5rem, 15vw, 5.5rem);
+    }
+
+    .home-contact-address {
+        font-size: 0.9rem;
+    }
+
+    .home-contact-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-contact-actions .btn {
+        width: 100%;
+    }
+
+}
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-contact-actions .btn {
+        transition: none;
+    }
+
+}

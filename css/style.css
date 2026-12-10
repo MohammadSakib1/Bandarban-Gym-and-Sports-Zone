@@ -1,0 +1,72 @@
+
+/* =====================================================
+   BANDARBAN GYM & SPORTS ZONE
+   style.css — Global Style Overrides
+
+   Shared foundation: base.css
+   Shared layout: layout.css
+   Section styling: css/pages/
+
+   Keep this file for website-wide refinements only.
+===================================================== */
+
+
+/* ---------- Global Main Content ---------- */
+
+#mainContent {
+    position: relative;
+    width: 100%;
+}
+
+
+/* ---------- Section Anchor Offset ---------- */
+
+#mainContent section[id] {
+    scroll-margin-top: calc(var(--header-h) + 10px);
+}
+
+
+/* ---------- Form Accessibility ---------- */
+
+input,
+select,
+textarea {
+    color: var(--white);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #777b82;
+    opacity: 1;
+}
+
+
+/* ---------- Image Rendering ---------- */
+
+img {
+    height: auto;
+}
+
+.hero-media img {
+    height: 100%;
+}
+
+
+/* ---------- Selection ---------- */
+
+::selection {
+    background: var(--red);
+    color: #fff;
+}
+
+
+/* ---------- Responsive Overflow Protection ---------- */
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+#mainContent {
+    overflow-x: clip;
+}

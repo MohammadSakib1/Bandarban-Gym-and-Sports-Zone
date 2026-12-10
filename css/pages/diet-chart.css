@@ -1,0 +1,365 @@
+/* =====================================================
+   BANDARBAN GYM & SPORTS ZONE
+   DIET CHART — Complete section stylesheet
+   Requires: base.css and layout.css
+===================================================== */
+
+/* ---------- Section background and atmosphere ---------- */
+#diet-chart {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(180deg, #08090b 0%, #101116 50%, #090a0c 100%);
+}
+
+#diet-chart::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(227, 30, 36, 0.15), transparent 28%),
+    radial-gradient(ellipse at 88% 18%, rgba(255, 255, 255, 0.05), transparent 25%),
+    radial-gradient(ellipse at 78% 88%, rgba(227, 30, 36, 0.10), transparent 30%);
+}
+
+#diet-chart::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(8, 9, 11, 0.94), rgba(8, 9, 11, 0.88)),
+    url("../../assets/gym-wide-01.webp") center / cover no-repeat;
+  opacity: 0.19;
+}
+
+#diet-chart > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Section heading ---------- */
+#diet-chart .section-head {
+  align-items: end;
+  margin-bottom: 48px;
+}
+
+#diet-chart .section-head h2 {
+  color: var(--white);
+}
+
+#diet-chart .section-head p {
+  max-width: 420px;
+  color: #b7bbc2;
+  font-size: 0.95rem;
+}
+
+/* ---------- Main two-column layout ---------- */
+#diet-chart .diet-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: 28px;
+}
+
+/* ---------- Left information panel ---------- */
+#diet-chart .diet-info {
+  position: relative;
+  padding: 34px 32px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 16px;
+  background: linear-gradient(155deg, rgba(27, 30, 36, 0.93), rgba(14, 16, 20, 0.95));
+  box-shadow: 0 20px 46px rgba(0, 0, 0, 0.23), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+#diet-chart .diet-info::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 0;
+  width: 3px;
+  background: var(--red);
+}
+
+#diet-chart .diet-info h3 {
+  margin: 17px 0 13px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4vw, 3.35rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: 0.025em;
+}
+
+#diet-chart .diet-info > p {
+  margin: 0;
+  color: #b7bbc2;
+  font-size: 0.91rem;
+  line-height: 1.75;
+}
+
+/* ---------- Benefit rows ---------- */
+#diet-chart .diet-benefits {
+  display: grid;
+  gap: 0;
+  margin-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.085);
+}
+
+#diet-chart .diet-benefit {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  padding: 20px 10px 18px 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 5px;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+#diet-chart .diet-benefit:hover {
+  transform: translateX(4px);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+#diet-chart .diet-benefit > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(227, 30, 36, 0.35);
+  border-radius: 50%;
+  background: rgba(227, 30, 36, 0.10);
+  color: #ff555b;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+#diet-chart .diet-benefit h4 {
+  margin: 0 0 4px;
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+#diet-chart .diet-benefit p {
+  margin: 0;
+  color: #aeb3bb;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+/* ---------- Form panel ---------- */
+#diet-chart .diet-form-wrap {
+  position: relative;
+  padding: 34px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  background: linear-gradient(155deg, rgba(25, 28, 34, 0.97), rgba(13, 15, 19, 0.98));
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.27), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+}
+
+#diet-chart .diet-form-wrap::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--red), rgba(227, 30, 36, 0.12));
+}
+
+#diet-chart .diet-form {
+  position: relative;
+}
+
+#diet-chart .diet-form-heading {
+  margin-bottom: 25px;
+}
+
+#diet-chart .diet-form-heading h3 {
+  margin: 10px 0 4px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.025em;
+}
+
+#diet-chart .diet-form-heading p {
+  margin: 0;
+  color: #aeb3bb;
+  font-size: 0.86rem;
+}
+
+/* ---------- Form fields ---------- */
+#diet-chart .diet-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+}
+
+#diet-chart .diet-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+}
+
+#diet-chart .diet-field-full {
+  margin-top: 18px;
+}
+
+#diet-chart .diet-field label {
+  color: #e4e5e8;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+#diet-chart .diet-field input,
+#diet-chart .diet-field select,
+#diet-chart .diet-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 7px;
+  outline: none;
+  background: rgba(5, 6, 8, 0.55);
+  color: #f7f7f5;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+#diet-chart .diet-field input::placeholder,
+#diet-chart .diet-field textarea::placeholder {
+  color: #858b95;
+  opacity: 1;
+}
+
+#diet-chart .diet-field select {
+  color-scheme: dark;
+  cursor: pointer;
+}
+
+#diet-chart .diet-field select option {
+  background: #171a20;
+  color: #f7f7f5;
+}
+
+#diet-chart .diet-field textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+#diet-chart .diet-field input:focus,
+#diet-chart .diet-field select:focus,
+#diet-chart .diet-field textarea:focus {
+  border-color: rgba(255, 52, 58, 0.8);
+  background: rgba(8, 9, 12, 0.88);
+  box-shadow: 0 0 0 4px rgba(227, 30, 36, 0.12);
+}
+
+#diet-chart .diet-submit {
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 23px;
+  border-radius: 6px;
+  box-shadow: 0 14px 30px rgba(227, 30, 36, 0.16);
+}
+
+#diet-chart .diet-submit span {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+#diet-chart .diet-disclaimer {
+  margin: 13px 0 0;
+  color: #969ca6;
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+/* The result element is populated by diet.js */
+#diet-chart .diet-result {
+  display: none;
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-left: 3px solid var(--red);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.035);
+  color: #e8e9eb;
+}
+
+#diet-chart .diet-result:not(:empty) {
+  display: block;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1000px) {
+  #diet-chart .diet-layout {
+    grid-template-columns: 1fr;
+  }
+
+  #diet-chart .diet-info {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 780px) {
+  #diet-chart::after {
+    background-position: 60% center;
+    opacity: 0.14;
+  }
+
+  #diet-chart .section-head {
+    margin-bottom: 30px;
+  }
+
+  #diet-chart .diet-layout {
+    gap: 18px;
+  }
+
+  #diet-chart .diet-info,
+  #diet-chart .diet-form-wrap {
+    padding: 27px 24px;
+  }
+
+  #diet-chart .diet-benefit:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 560px) {
+  #diet-chart .diet-fields {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  #diet-chart .diet-field-full {
+    margin-top: 15px;
+  }
+
+  #diet-chart .diet-info,
+  #diet-chart .diet-form-wrap {
+    padding: 25px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #diet-chart .diet-benefit {
+    transition: none;
+  }
+}

@@ -1,0 +1,257 @@
+
+/* =====================================================
+   BANDARBAN GYM & SPORTS ZONE — home.css
+   Home section only: Hero + Moving Strip.
+   Original design preserved.
+===================================================== */
+
+/* ---------- HERO ---------- */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: hero-zoom 22s ease-out forwards;
+}
+
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(9, 10, 12, 0.95) 0%, rgba(9, 10, 12, 0.7) 42%, rgba(9, 10, 12, 0.25) 100%),
+    linear-gradient(0deg, var(--bg), transparent 35%);
+}
+
+/* Red pillar lines */
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  z-index: 1;
+  background: linear-gradient(transparent, var(--red) 30%, var(--red) 70%, transparent);
+  opacity: 0.7;
+}
+
+.hero::before {
+  left: 24px;
+}
+
+.hero::after {
+  right: 24px;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding: 120px 0 40px;
+}
+
+.hero-location {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 22px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.hero-location::before {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: var(--red);
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(3.2rem, min(12vw, 13vh), 10.5rem);
+  line-height: 0.84;
+  text-transform: uppercase;
+}
+
+.hero-title .line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-title .line > span {
+  display: block;
+  transform: translateY(105%);
+  animation: line-up 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.hero-title .line:nth-child(2) > span {
+  animation-delay: 0.12s;
+}
+
+.hero-title .line:nth-child(3) > span {
+  animation-delay: 0.24s;
+}
+
+.hero-title .line:nth-child(4) > span {
+  animation-delay: 0.36s;
+}
+
+.hero-title .line:nth-child(n + 3) {
+  color: var(--red);
+}
+
+.hero-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-address {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+/* ---------- HERO ANIMATIONS ---------- */
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.14);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes line-up {
+  to {
+    transform: none;
+  }
+}
+
+/* ---------- HERO MOBILE ---------- */
+
+@media (max-width: 780px) {
+
+  .hero::before {
+    left: 10px;
+  }
+
+  .hero::after {
+    right: 10px;
+  }
+
+  .hero-inner {
+    padding: 130px 0 40px;
+  }
+
+  .hero-address {
+    text-align: left;
+  }
+
+}
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-title .line > span {
+    transform: none;
+  }
+
+}
+
+/* ---------- MOVING STRIP ---------- */
+
+.strip {
+  overflow: hidden;
+  padding: 16px 0;
+  background: var(--red);
+}
+
+.strip-track {
+  display: flex;
+  width: max-content;
+  animation: strip-move 32s linear infinite;
+}
+
+.strip-group {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.strip-group li {
+  padding: 0 28px;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.strip-group li::after {
+  content: "/";
+  margin-left: 56px;
+  opacity: 0.55;
+}
+
+@keyframes strip-move {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- STRIP MOBILE ---------- */
+
+@media (max-width: 780px) {
+
+  .strip-group li {
+    font-size: 1.6rem;
+  }
+
+}
+
+/* ---------- STRIP REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .strip-track {
+    animation: none;
+  }
+
+}

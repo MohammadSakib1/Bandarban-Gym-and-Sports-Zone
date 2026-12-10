@@ -1,0 +1,227 @@
+
+<!-- =========================================
+     DIET CHART SECTION
+     BANDARBAN GYM & SPORTS ZONE
+========================================= -->
+
+<section class="section diet-chart" id="diet-chart">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-head reveal">
+            <div>
+                <span class="eyebrow">NUTRITION & WELLNESS</span>
+                <h2>Fuel your<br><span class="accent">progress.</span></h2>
+            </div>
+
+            <p>
+                Every fitness journey needs the right nutrition.
+                Share your basic details to get started with
+                a trainer-assisted diet plan.
+            </p>
+        </div>
+
+
+        <div class="diet-layout">
+
+            <!-- Information -->
+            <div class="diet-info reveal">
+
+                <span class="eyebrow">YOUR BODY. YOUR GOALS.</span>
+
+                <h3>Eat better.<br>Get stronger.</h3>
+
+                <p>
+                    Your nutrition should support your training,
+                    lifestyle and fitness goals. Our team can help
+                    you understand the right direction.
+                </p>
+
+                <div class="diet-benefits">
+
+                    <div class="diet-benefit">
+                        <span>01</span>
+                        <div>
+                            <h4>Personal Goals</h4>
+                            <p>Focus on your individual fitness target.</p>
+                        </div>
+                    </div>
+
+                    <div class="diet-benefit">
+                        <span>02</span>
+                        <div>
+                            <h4>Food Preferences</h4>
+                            <p>Consider your everyday food choices.</p>
+                        </div>
+                    </div>
+
+                    <div class="diet-benefit">
+                        <span>03</span>
+                        <div>
+                            <h4>Trainer Guidance</h4>
+                            <p>Get guidance from the gym team.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Diet Chart Form -->
+            <div class="diet-form-wrap reveal">
+
+                <form id="dietForm" class="diet-form">
+
+                    <div class="diet-form-heading">
+                        <span class="eyebrow">GET STARTED</span>
+                        <h3>Your Fitness Profile</h3>
+                        <p>Enter your details below.</p>
+                    </div>
+
+
+                    <div class="diet-fields">
+
+                        <div class="diet-field">
+                            <label for="dietName">Full Name</label>
+                            <input
+                                type="text"
+                                id="dietName"
+                                name="name"
+                                placeholder="Enter your name"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietAge">Age</label>
+                            <input
+                                type="number"
+                                id="dietAge"
+                                name="age"
+                                placeholder="Your age"
+                                min="16"
+                                max="100"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietWeight">Weight (kg)</label>
+                            <input
+                                type="number"
+                                id="dietWeight"
+                                name="weight"
+                                placeholder="e.g. 65"
+                                min="20"
+                                max="300"
+                                step="0.1"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietHeight">Height (cm)</label>
+                            <input
+                                type="number"
+                                id="dietHeight"
+                                name="height"
+                                placeholder="e.g. 170"
+                                min="100"
+                                max="250"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietGender">Gender</label>
+                            <select id="dietGender" name="gender" required>
+                                <option value="">Select gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                                <option value="prefer-not-to-say">Prefer not to say</option>
+                            </select>
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietGoal">Fitness Goal</label>
+                            <select id="dietGoal" name="goal" required>
+                                <option value="">Choose your goal</option>
+                                <option value="weight-loss">Weight Loss</option>
+                                <option value="muscle-gain">Muscle Gain</option>
+                                <option value="weight-maintenance">Weight Maintenance</option>
+                                <option value="general-fitness">General Fitness</option>
+                            </select>
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietActivity">Activity Level</label>
+                            <select id="dietActivity" name="activity" required>
+                                <option value="">Select activity level</option>
+                                <option value="beginner">Beginner</option>
+                                <option value="moderate">Moderately Active</option>
+                                <option value="active">Very Active</option>
+                            </select>
+                        </div>
+
+
+                        <div class="diet-field">
+                            <label for="dietPreference">Food Preference</label>
+                            <select id="dietPreference" name="food" required>
+                                <option value="">Choose preference</option>
+                                <option value="vegetarian">Vegetarian</option>
+                                <option value="non-vegetarian">Non-Vegetarian</option>
+                                <option value="both">Both</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="diet-field diet-field-full">
+                        <label for="dietNotes">
+                            Additional Information (Optional)
+                        </label>
+
+                        <textarea
+                            id="dietNotes"
+                            name="notes"
+                            rows="3"
+                            placeholder="Food allergies, dietary restrictions or other relevant information..."
+                        ></textarea>
+                    </div>
+
+
+                    <button type="submit" class="btn diet-submit">
+                        Request My Diet Chart
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                    <p class="diet-disclaimer">
+                        Your information will be used to prepare
+                        a trainer-assisted nutrition plan.
+                    </p>
+
+                    <div
+                        id="dietResult"
+                        class="diet-result"
+                        aria-live="polite"
+                    ></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
