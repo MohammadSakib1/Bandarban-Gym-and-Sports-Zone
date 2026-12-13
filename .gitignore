@@ -1,0 +1,16 @@
+
+# Dependencies
+node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Environment files
+.env
+.env.local
+
+# Operating system
+.DS_Store
+Thumbs.db
